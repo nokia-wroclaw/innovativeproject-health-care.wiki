@@ -7,6 +7,7 @@ There is also an interactive SwaggerUI documentation available on [localhost:500
 Before running app you will have to apply migrations.
 
 From root project directory:
+
     export FLASK_APP=backend.app
     flask db upgrade
 
