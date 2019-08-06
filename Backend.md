@@ -3,6 +3,13 @@ The most detailed documentation is available via [Postman](https://documenter.ge
 
 There is also an interactive SwaggerUI documentation available on [localhost:5000/apidocs](http://localhost:5000/apidocs) when running Flask in dev mode.
 
+# Applying migrations
+Before running app you will have to apply migrations.
+
+From root project directory:
+    export FLASK_APP=backend.app
+    flask db upgrade
+
 # Running Flask in dev mode
 Running backend in development mode exposes SwaggerUI apidocs and enables CORS.
 
